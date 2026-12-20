@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "package": "io.github.itemrendererfix.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "refmap": "itemrendererfix.refmap.json",
+  "injectors": { "defaultRequire": 1 },
+  "mixins": [],
+  "client": [ "EntityRenderDispatcherMixin", "ItemEntityRendererMixin" ]
+}
