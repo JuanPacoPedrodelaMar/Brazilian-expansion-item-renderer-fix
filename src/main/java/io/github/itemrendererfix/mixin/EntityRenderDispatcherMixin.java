@@ -15,7 +15,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 @Mixin(EntityRenderDispatcher.class)
 public abstract class EntityRenderDispatcherMixin {
 
-    // Verified against forge-1.20.1-47.4.32-client.jar: EntityRenderDispatcher has exactly one method
     // m_114382_ (getRenderer) with generic signature <T extends Entity> EntityRenderer<? super T> (T), and it is
     // what render() calls. It has two return points; RETURN covers both.
     // Runs per rendered entity, so it logs nothing and exits on the cheapest checks first.
